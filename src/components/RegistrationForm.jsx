@@ -55,8 +55,8 @@ const RegistrationForm = () => {
         type="submit"
         disabled={isDisable}
         className="submitButton"
-        value='Зарегистрироваться' /
-      >        
+        value='Зарегистрироваться' 
+      />        
     </form>
   );
 };
